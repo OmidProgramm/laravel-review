@@ -11,3 +11,8 @@ Route::get("/slider",function(){
 Route::get("/user/{id}",function($id){
     return "User => $id";
 });
+Route::any("/test",function(){
+    return "Any";
+});
+
+Route::redirect("/old","/new");
