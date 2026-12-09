@@ -3,11 +3,11 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
         <title>Laravel Review</title>
        
     </head>
     <body>
-       <h1>Laravel</h1>
+       <h1 class="bg-red-500">Laravel</h1>
     </body>
 </html>
