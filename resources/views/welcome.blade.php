@@ -8,6 +8,7 @@
        
     </head>
     <body>
-       <h1 class="bg-red-500">Laravel</h1>
+       <h1 class="bg-red-500 p-6 mb-3">Laravel</h1>
+       @yield('content')
     </body>
 </html>
