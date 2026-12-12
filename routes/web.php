@@ -21,4 +21,20 @@ Route::any("/test",function(){
     return "Any";
 });
 
-Route::redirect("/old","/new");
+Route::prefix("/admin")->name("admin.")->group(function(){
+    Route::get("/dash",function(){
+        return "Admin Dashboard";
+    })->name("dash");
+    Route::get("/setting",function(){
+        return "Admin Setting";
+    })->name("setting");
+    Route::get("/users",function(){
+        return "Admin Users";
+    })->name("users");
+    Route::get("/products",function(){
+        return "Admin Products";
+    })->name("products");
+});
+
+
+Route::redirect("/old","/");
