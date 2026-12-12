@@ -7,8 +7,8 @@
         <title>Laravel Review</title>
        
     </head>
-    <body>
-       <h1 class="bg-blue-400 p-6 mb-3">Laravel</h1>
+    <body class="bg-blue-400 text-amber-50">
+       <h1>Laravel</h1>
        @yield('content')
     </body>
 </html>
