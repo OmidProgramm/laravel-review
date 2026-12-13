@@ -1,0 +1,1 @@
+<footer class="bg-blue-700 text-amber-50 p-3">Footer</footer>
