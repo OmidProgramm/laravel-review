@@ -11,7 +11,6 @@ class HomeController extends Controller
      */
     public function __invoke(Request $request)
     {
-        $name = "Salomon";
-        return view("welcome",["name"=>$name]);
+        return view("home");
     }
 }
