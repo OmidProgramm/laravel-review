@@ -9,6 +9,12 @@
     </head>
     <body class="bg-blue-400 text-amber-50">
        <h1>Laravel</h1>
+        @php
+           $lastName = "omidvari";
+       @endphp
+       <h3>Nmae is {{$name}} Last Name {{$lastName}} </h3>
+
+      
        @yield('content')
     </body>
 </html>
