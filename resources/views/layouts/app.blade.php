@@ -1,22 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-    <!-- Head -->
-    @include('partials.head')
+    {{-- HEAD --}}
+    @include("partials.head")
 <body>
-<div class="min-h-screen bg-slate-100 font-sans text-slate-800">
+    {{-- HEADER --}}
+    @include("partials.header")
+    
+    {{-- MAIN --}}
+    @yield('container')
 
-    <!-- Header -->
-    @include('partials.header')
+     {{-- FOOTER --}}
+    @include("partials.footer")
 
-    <!-- Main -->
-    <main class="mx-auto max-w-3xl px-5 py-12">
-        @yield('content')
-    </main>
-
-    <!-- Footer -->
-    @include('partials.footer')
-</div>
- <!-- Javascript -->
-@yield('js')
+     {{-- MAIN --}}
+    @yield('js')
 </body>
 </html>

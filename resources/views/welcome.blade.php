@@ -10,7 +10,5 @@
     <body class="bg-blue-400 text-amber-50">
        <h1>Laravel</h1>
        @yield('content')
-
-     
     </body>
 </html>
