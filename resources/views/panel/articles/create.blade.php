@@ -14,18 +14,22 @@
                     <div class="space-y-4 p-5">
 
                         <div class="rounded-xl bg-white p-6 shadow-sm">
-                            <form action="/" method="POST">
+                            <form action="{{route('article.store')}}" method="POST">
                                 @csrf
-                                <label for="basicInput" class="mb-2 block text-sm font-medium text-slate-700">
+                                <label for="title" class="mb-2 block text-sm font-medium text-slate-700">
                                     Add Text Input
                                 </label>
 
                                 <input
                                     type="text"
-                                    id="basicInput"
+                                    id="title"
+                                    name="title"
                                     placeholder="Enter some text..."
                                     class="mb-4 w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100"
                                 >
+                                @error("title")
+                                    <p class="my-2 text-md text-red-600">{{ $message }}</p>
+                                @enderror
 
                                 <input
                                     type="submit"

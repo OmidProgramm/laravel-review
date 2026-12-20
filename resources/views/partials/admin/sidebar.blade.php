@@ -15,7 +15,7 @@
 
         <div class="mt-4 space-y-1 px-3">
 
-            <a href="index.html"
+            <a href="{{route('panel.index')}}"
                class="flex items-center gap-3 rounded-lg bg-blue-600 px-4 py-3 text-white">
                 <i data-lucide="layout-dashboard" class="h-5 w-5"></i>
                 Dashboard
@@ -33,7 +33,7 @@
                 Products
             </a>
 
-            <a href="forms.html"
+            <a href="{{route('article.create')}}"
                class="flex items-center gap-3 rounded-lg px-4 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-white">
                 <i data-lucide="list-checks" class="h-5 w-5"></i>
                 Forms
