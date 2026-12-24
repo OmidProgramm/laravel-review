@@ -39,8 +39,35 @@ class ArticleController extends Controller
         ]); */
         
         /* $articles = DB::table('articles')->get(); */
-        $articles = Article::latest()->get();
-        return view("test",compact("articles"));
+        /* $articles = Article::latest()->get();
+        return view("test",compact("articles")); */
+       /*  $articles = Article::create([
+            'title' => 'Title 4', 
+            'category' => 'Caption 4', 
+            'caption' =>'Description 4', 
+            'is_new' => true
+        ]); */
+        /* $articles = new Article();
+        $articles->title = 'Title 5'; 
+            $articles->category = 'Caption 5'; 
+            $articles->caption ='Description 5'; 
+            $articles->is_new = true;
+            $articles->save();
+ */
+           /*  $articles = Article::firstOrCreate([
+            'title' => 'Title 6', 
+            'category' => 'Caption 6', 
+            'caption' =>'Description 6', 
+            'is_new' => false
+        ]); */
+      /*   */
+        $articles = Article::updateOrCreate([
+            'title' => 'Title 7', 
+            'category' => 'Caption 7', 
+            'caption' =>'Description 7', 
+            'is_new' => true
+        ]);
 
+        dd($articles);
     }
 }
