@@ -15,26 +15,33 @@
 
         <div class="mt-4 space-y-1 px-3">
 
-            <a href="{{route('panel.index')}}"
-               class="flex items-center gap-3 rounded-lg bg-blue-600 px-4 py-3 text-white">
+            <a href="{{ route('panel.index') }}"
+            class="flex items-center gap-3 rounded-lg px-4 py-3 transition
+            {{ request()->routeIs('panel.index') ? 'bg-blue-600 text-white' : 'text-slate-300 hover:bg-slate-800 hover:text-white' }}">
                 <i data-lucide="layout-dashboard" class="h-5 w-5"></i>
                 Dashboard
             </a>
 
             <a href="users.html"
-               class="flex items-center gap-3 rounded-lg px-4 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-white">
+               class="flex items-center gap-3 rounded-lg px-4 py-3 
+               {{request()->routeIs('panel.users.index') ? 'bg-blue-600 text-white': 'text-slate-300  hover:bg-slate-800 hover:text-white'}}  
+               transition">
                 <i data-lucide="users" class="h-5 w-5"></i>
                 Users
             </a>
 
             <a href="products.html"
-               class="flex items-center gap-3 rounded-lg px-4 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-white">
+               class="flex items-center gap-3 rounded-lg px-4 py-3  transition
+               {{request()->routeIs('panel.users.index') ? 'bg-blue-600 text-white': 'text-slate-300  hover:bg-slate-800 hover:text-white'}}
+               ">
                 <i data-lucide="package" class="h-5 w-5"></i>
                 Products
             </a>
 
             <a href="{{route('article.create')}}"
-               class="flex items-center gap-3 rounded-lg px-4 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-white">
+               class="flex items-center gap-3 rounded-lg px-4 py-3 transition
+               {{request()->routeIs('article.create') ? 'bg-blue-600 text-white': 'text-slate-300  hover:bg-slate-800 hover:text-white'}}
+               ">
                 <i data-lucide="list-checks" class="h-5 w-5"></i>
                 Forms
             </a>
