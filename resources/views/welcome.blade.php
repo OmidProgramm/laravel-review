@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
-        <title>Laravel Review</title>
-       
-    </head>
-    <body class="bg-blue-400 text-amber-50">
-       <h1>Laravel</h1>
-       @yield('content')
-    </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="w-100 mx-auto my-20 p-5 bg-blue-300 text-center border rounded-2xl font-bold">HELLO LARAVEL</h1>
+</body>
 </html>

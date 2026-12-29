@@ -5,7 +5,7 @@ use App\Http\Controllers\Admin\ArticleController;
 use Illuminate\Support\Facades\Route;
 
 Route::get("/",function(){
-    view("welcome");
+    return view("welcome");
 });
 
 Route::get("/admin",[AdminController::class,"index"])->name("panel.index");

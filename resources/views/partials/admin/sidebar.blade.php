@@ -35,7 +35,7 @@
                {{request()->routeIs('panel.users.index') ? 'bg-blue-600 text-white': 'text-slate-300  hover:bg-slate-800 hover:text-white'}}
                ">
                 <i data-lucide="package" class="h-5 w-5"></i>
-                Products
+                Articles
             </a>
 
             <a href="{{route('article.create')}}"

@@ -29,10 +29,10 @@
                         <thead class="bg-slate-50 text-sm text-slate-600">
                             <tr>
                                 <th class="px-5 py-4 font-semibold">ID</th>
-                                <th class="px-5 py-4 font-semibold">User</th>
-                                <th class="px-5 py-4 font-semibold">Action</th>
-                                <th class="px-5 py-4 font-semibold">Status</th>
-                                <th class="px-5 py-4 font-semibold">Date</th>
+                                <th class="px-5 py-4 font-semibold">Title</th>
+                                <th class="px-5 py-4 font-semibold">Category</th>
+                                <th class="px-5 py-4 font-semibold">Caption</th>
+                                <th class="px-5 py-4 font-semibold">Is New</th>
                             </tr>
                         </thead>
 
